@@ -1,0 +1,181 @@
+﻿Data;Regione;Agente;Prodotto;Quantità;Prezzo unitario;Importo;Note
+04/01/2024;Lazio;Romano Sara;Docking station;2;129,00;258,00;"Cliente nuovo; verificare fido"
+04/01/2024;Campania;Esposito Ciro;Stampante laser;7;189,00;1.323,00;
+07/01/2024;Veneto;Ferrari Giulia;"Monitor 27""";3;239,90;647,73;
+07/01/2024;Lazio;Bianchi Luca;Stampante laser;19;189,00;3.231,90;
+08/01/2024;Lombardia;Rossi Mario;Tastiera wireless;14;34,50;483,00;"Cliente nuovo; verificare fido"
+08/01/2024;Sicilia;Greco Marco;Stampante laser;22;189,00;4.158,00;
+09/01/2024;Campania;Esposito Ciro;Stampante laser;23;189,00;4.347,00;"Cliente nuovo; verificare fido"
+09/01/2024;Sicilia;Greco Marco;Mouse ergonomico;22;24,90;493,02;
+12/01/2024;Sicilia;Greco Marco;Tastiera wireless;10;34,50;345,00;
+13/01/2024;Lombardia;Colombo Anna;Stampante laser;16;189,00;2.872,80;Reso parziale
+16/01/2024;Campania;Esposito Ciro;"Notebook 15""";17;749,00;11.459,70;
+18/01/2024;Lazio;Romano Sara;Mouse ergonomico;2;24,90;49,80;"Cliente nuovo; verificare fido"
+20/01/2024;Campania;Esposito Ciro;Stampante laser;16;189,00;2.721,60;
+20/01/2024;Campania;Esposito Ciro;Docking station;22;129,00;2.838,00;
+22/01/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;23;34,50;714,15;Reso parziale
+24/01/2024;Lombardia;Colombo Anna;Tastiera wireless;6;34,50;207,00;Consegna urgente
+24/01/2024;Lazio;Romano Sara;"Monitor 27""";24;239,90;5.757,60;Consegna urgente
+27/01/2024;Veneto;Ferrari Giulia;"Monitor 27""";15;239,90;3.238,65;"Cliente nuovo; verificare fido"
+29/01/2024;Lazio;Romano Sara;Stampante laser;9;189,00;1.530,90;
+01/02/2024;Lazio;Bianchi Luca;"Notebook 15""";6;749,00;4.494,00;
+02/02/2024;Lombardia;Colombo Anna;Stampante laser;6;189,00;1.077,30;
+02/02/2024;Lazio;Romano Sara;Stampante laser;12;189,00;2.154,60;
+02/02/2024;Veneto;Ricci Paolo;Mouse ergonomico;13;24,90;291,33;
+05/02/2024;Emilia-Romagna;Bruno Elena;"Notebook 15""";7;749,00;5.243,00;
+08/02/2024;Lazio;Bianchi Luca;Tastiera wireless;20;34,50;690,00;
+08/02/2024;Sicilia;Greco Marco;Stampante laser;4;189,00;718,20;"Cliente nuovo; verificare fido"
+08/02/2024;Lombardia;Rossi Mario;Stampante laser;13;189,00;2.457,00;Reso parziale
+10/02/2024;Campania;Esposito Ciro;Mouse ergonomico;4;24,90;99,60;Consegna urgente
+13/02/2024;Veneto;Ricci Paolo;Tastiera wireless;3;34,50;103,50;
+15/02/2024;Emilia-Romagna;Bruno Elena;Mouse ergonomico;23;24,90;572,70;"Cliente nuovo; verificare fido"
+15/02/2024;Lazio;Romano Sara;"Monitor 27""";23;239,90;5.517,70;"Cliente nuovo; verificare fido"
+17/02/2024;Emilia-Romagna;Bruno Elena;Docking station;9;129,00;1.102,95;
+19/02/2024;Lazio;Romano Sara;Docking station;8;129,00;1.032,00;
+22/02/2024;Emilia-Romagna;Bruno Elena;"Monitor 27""";17;239,90;3.670,47;
+22/02/2024;Lombardia;Colombo Anna;Mouse ergonomico;9;24,90;224,10;Reso parziale
+24/02/2024;Veneto;Ricci Paolo;Tastiera wireless;3;34,50;103,50;
+25/02/2024;Veneto;Ferrari Giulia;Tastiera wireless;7;34,50;217,35;"Cliente nuovo; verificare fido"
+25/02/2024;Veneto;Ricci Paolo;Docking station;3;129,00;387,00;Consegna urgente
+26/02/2024;Veneto;Ferrari Giulia;Mouse ergonomico;21;24,90;496,75;
+29/02/2024;Veneto;Ricci Paolo;Docking station;3;129,00;387,00;
+01/03/2024;Lombardia;Rossi Mario;Stampante laser;15;189,00;2.835,00;"Cliente nuovo; verificare fido"
+04/03/2024;Emilia-Romagna;Bruno Elena;"Monitor 27""";18;239,90;4.318,20;
+04/03/2024;Emilia-Romagna;Bruno Elena;Stampante laser;24;189,00;4.536,00;Consegna urgente
+05/03/2024;Lazio;Bianchi Luca;Tastiera wireless;7;34,50;229,42;"Cliente nuovo; verificare fido"
+06/03/2024;Sicilia;Greco Marco;Tastiera wireless;18;34,50;558,90;
+06/03/2024;Emilia-Romagna;Bruno Elena;Mouse ergonomico;22;24,90;493,02;"Cliente nuovo; verificare fido"
+07/03/2024;Sicilia;Greco Marco;Stampante laser;17;189,00;3.213,00;Consegna urgente
+08/03/2024;Sicilia;Greco Marco;"Monitor 27""";6;239,90;1.439,40;Consegna urgente
+08/03/2024;Sicilia;Greco Marco;Tastiera wireless;22;34,50;683,10;
+08/03/2024;Lazio;Bianchi Luca;Tastiera wireless;2;34,50;69,00;"Cliente nuovo; verificare fido"
+11/03/2024;Sicilia;Greco Marco;"Notebook 15""";15;749,00;10.673,25;"Cliente nuovo; verificare fido"
+12/03/2024;Emilia-Romagna;Bruno Elena;Mouse ergonomico;17;24,90;380,97;"Cliente nuovo; verificare fido"
+13/03/2024;Emilia-Romagna;Bruno Elena;Stampante laser;7;189,00;1.190,70;
+16/03/2024;Lombardia;Colombo Anna;Mouse ergonomico;11;24,90;273,90;Reso parziale
+17/03/2024;Veneto;Ferrari Giulia;"Monitor 27""";22;239,90;5.013,91;
+18/03/2024;Emilia-Romagna;Bruno Elena;"Monitor 27""";9;239,90;2.159,10;Consegna urgente
+19/03/2024;Emilia-Romagna;Bruno Elena;Mouse ergonomico;16;24,90;398,40;Reso parziale
+20/03/2024;Lazio;Romano Sara;Stampante laser;13;189,00;2.334,15;Consegna urgente
+21/03/2024;Campania;Esposito Ciro;"Notebook 15""";24;749,00;17.077,20;
+23/03/2024;Sicilia;Greco Marco;Mouse ergonomico;23;24,90;572,70;Consegna urgente
+25/03/2024;Sicilia;Greco Marco;Stampante laser;3;189,00;567,00;
+25/03/2024;Lombardia;Colombo Anna;Tastiera wireless;2;34,50;69,00;
+26/03/2024;Veneto;Ricci Paolo;Mouse ergonomico;5;24,90;112,05;Reso parziale
+28/03/2024;Lombardia;Colombo Anna;"Notebook 15""";23;749,00;17.227,00;Consegna urgente
+28/03/2024;Campania;Esposito Ciro;Docking station;3;129,00;367,65;
+29/03/2024;Lombardia;Colombo Anna;"Notebook 15""";15;749,00;11.235,00;
+01/04/2024;Campania;Esposito Ciro;"Notebook 15""";17;749,00;12.733,00;
+02/04/2024;Campania;Esposito Ciro;"Monitor 27""";7;239,90;1.595,33;Reso parziale
+04/04/2024;Sicilia;Greco Marco;Tastiera wireless;15;34,50;517,50;
+06/04/2024;Lombardia;Colombo Anna;"Notebook 15""";1;749,00;749,00;Reso parziale
+07/04/2024;Sicilia;Greco Marco;"Monitor 27""";15;239,90;3.598,50;Reso parziale
+10/04/2024;Emilia-Romagna;Bruno Elena;Stampante laser;13;189,00;2.334,15;Reso parziale
+11/04/2024;Lazio;Romano Sara;"Monitor 27""";23;239,90;5.517,70;Consegna urgente
+13/04/2024;Lombardia;Rossi Mario;"Notebook 15""";3;749,00;2.134,65;Consegna urgente
+14/04/2024;Lombardia;Rossi Mario;Docking station;13;129,00;1.593,15;"Cliente nuovo; verificare fido"
+15/04/2024;Emilia-Romagna;Bruno Elena;"Notebook 15""";15;749,00;11.235,00;
+17/04/2024;Veneto;Ferrari Giulia;Tastiera wireless;12;34,50;393,30;"Cliente nuovo; verificare fido"
+19/04/2024;Lazio;Bianchi Luca;Tastiera wireless;7;34,50;229,42;
+19/04/2024;Campania;Esposito Ciro;"Notebook 15""";16;749,00;11.384,80;"Cliente nuovo; verificare fido"
+20/04/2024;Lazio;Bianchi Luca;"Notebook 15""";9;749,00;6.741,00;
+23/04/2024;Sicilia;Greco Marco;Mouse ergonomico;1;24,90;23,65;
+24/04/2024;Lombardia;Rossi Mario;Docking station;23;129,00;2.670,30;
+27/04/2024;Lazio;Romano Sara;Docking station;20;129,00;2.580,00;
+30/04/2024;Emilia-Romagna;Bruno Elena;Stampante laser;25;189,00;4.725,00;Reso parziale
+01/05/2024;Lombardia;Rossi Mario;"Notebook 15""";5;749,00;3.557,75;
+04/05/2024;Veneto;Ferrari Giulia;Docking station;1;129,00;129,00;Consegna urgente
+06/05/2024;Lombardia;Colombo Anna;"Notebook 15""";24;749,00;17.976,00;Reso parziale
+06/05/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;3;34,50;98,32;
+07/05/2024;Lazio;Romano Sara;Mouse ergonomico;13;24,90;323,70;Consegna urgente
+09/05/2024;Lombardia;Rossi Mario;"Notebook 15""";20;749,00;14.980,00;
+11/05/2024;Emilia-Romagna;Bruno Elena;Stampante laser;19;189,00;3.591,00;
+14/05/2024;Lombardia;Colombo Anna;Tastiera wireless;22;34,50;759,00;Reso parziale
+15/05/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;23;34,50;753,82;Consegna urgente
+18/05/2024;Veneto;Ferrari Giulia;Stampante laser;7;189,00;1.256,85;
+21/05/2024;Lombardia;Colombo Anna;Mouse ergonomico;3;24,90;67,23;
+24/05/2024;Lazio;Bianchi Luca;"Notebook 15""";19;749,00;14.231,00;
+26/05/2024;Campania;Esposito Ciro;Stampante laser;21;189,00;3.770,55;
+28/05/2024;Lazio;Romano Sara;Mouse ergonomico;13;24,90;323,70;
+28/05/2024;Veneto;Ricci Paolo;Mouse ergonomico;10;24,90;249,00;Consegna urgente
+30/05/2024;Veneto;Ricci Paolo;"Notebook 15""";11;749,00;8.239,00;
+01/06/2024;Veneto;Ferrari Giulia;"Monitor 27""";23;239,90;5.517,70;Reso parziale
+03/06/2024;Campania;Esposito Ciro;"Notebook 15""";13;749,00;8.763,30;"Cliente nuovo; verificare fido"
+03/06/2024;Campania;Esposito Ciro;Tastiera wireless;2;34,50;65,55;
+03/06/2024;Emilia-Romagna;Bruno Elena;Docking station;5;129,00;645,00;
+06/06/2024;Sicilia;Greco Marco;"Monitor 27""";25;239,90;5.697,62;Consegna urgente
+06/06/2024;Emilia-Romagna;Bruno Elena;Stampante laser;18;189,00;3.402,00;Reso parziale
+06/06/2024;Lombardia;Colombo Anna;Mouse ergonomico;20;24,90;498,00;Reso parziale
+08/06/2024;Veneto;Ferrari Giulia;Stampante laser;5;189,00;945,00;Consegna urgente
+11/06/2024;Campania;Esposito Ciro;Tastiera wireless;9;34,50;294,97;Consegna urgente
+12/06/2024;Campania;Esposito Ciro;Stampante laser;22;189,00;3.742,20;
+13/06/2024;Emilia-Romagna;Bruno Elena;"Notebook 15""";7;749,00;4.718,70;"Cliente nuovo; verificare fido"
+14/06/2024;Veneto;Ricci Paolo;Mouse ergonomico;14;24,90;348,60;"Cliente nuovo; verificare fido"
+15/06/2024;Lazio;Bianchi Luca;"Monitor 27""";11;239,90;2.638,90;
+16/06/2024;Campania;Esposito Ciro;Stampante laser;7;189,00;1.323,00;Reso parziale
+19/06/2024;Veneto;Ricci Paolo;Docking station;17;129,00;2.193,00;Consegna urgente
+21/06/2024;Campania;Esposito Ciro;Mouse ergonomico;9;24,90;212,89;
+22/06/2024;Lombardia;Colombo Anna;"Monitor 27""";13;239,90;2.806,83;Reso parziale
+25/06/2024;Veneto;Ricci Paolo;"Notebook 15""";5;749,00;3.745,00;Consegna urgente
+28/06/2024;Sicilia;Greco Marco;"Notebook 15""";3;749,00;2.022,30;"Cliente nuovo; verificare fido"
+01/07/2024;Veneto;Ferrari Giulia;"Notebook 15""";8;749,00;5.992,00;
+01/07/2024;Emilia-Romagna;Bruno Elena;"Notebook 15""";18;749,00;13.482,00;
+02/07/2024;Lazio;Bianchi Luca;Docking station;23;129,00;2.818,65;
+04/07/2024;Sicilia;Greco Marco;Docking station;25;129,00;3.225,00;
+04/07/2024;Campania;Esposito Ciro;Mouse ergonomico;9;24,90;224,10;"Cliente nuovo; verificare fido"
+04/07/2024;Lombardia;Colombo Anna;Mouse ergonomico;9;24,90;212,89;Reso parziale
+05/07/2024;Veneto;Ferrari Giulia;Stampante laser;8;189,00;1.512,00;Consegna urgente
+07/07/2024;Lombardia;Rossi Mario;"Monitor 27""";16;239,90;3.454,56;
+09/07/2024;Lazio;Romano Sara;Tastiera wireless;8;34,50;248,40;
+11/07/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;22;34,50;683,10;
+11/07/2024;Campania;Esposito Ciro;"Monitor 27""";16;239,90;3.838,40;
+12/07/2024;Lazio;Romano Sara;"Monitor 27""";9;239,90;2.051,14;
+15/07/2024;Sicilia;Greco Marco;"Monitor 27""";16;239,90;3.454,56;Reso parziale
+15/07/2024;Sicilia;Greco Marco;Mouse ergonomico;2;24,90;49,80;
+16/07/2024;Veneto;Ferrari Giulia;Docking station;2;129,00;258,00;Consegna urgente
+19/07/2024;Emilia-Romagna;Bruno Elena;Docking station;4;129,00;516,00;
+21/07/2024;Lazio;Bianchi Luca;Docking station;17;129,00;1.973,70;
+23/07/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;11;34,50;341,55;
+23/07/2024;Lombardia;Rossi Mario;Tastiera wireless;3;34,50;98,32;Consegna urgente
+23/07/2024;Sicilia;Greco Marco;Mouse ergonomico;12;24,90;283,86;Consegna urgente
+23/07/2024;Lombardia;Colombo Anna;"Monitor 27""";12;239,90;2.590,92;
+25/07/2024;Campania;Esposito Ciro;"Notebook 15""";21;749,00;14.156,10;
+28/07/2024;Lombardia;Colombo Anna;"Notebook 15""";15;749,00;11.235,00;
+30/07/2024;Lazio;Bianchi Luca;Stampante laser;11;189,00;1.975,05;
+01/08/2024;Sicilia;Greco Marco;Tastiera wireless;24;34,50;786,60;
+03/08/2024;Lombardia;Rossi Mario;"Notebook 15""";8;749,00;5.992,00;Consegna urgente
+06/08/2024;Veneto;Ricci Paolo;Mouse ergonomico;16;24,90;398,40;Consegna urgente
+07/08/2024;Lombardia;Colombo Anna;Docking station;25;129,00;3.225,00;"Cliente nuovo; verificare fido"
+08/08/2024;Campania;Esposito Ciro;Mouse ergonomico;12;24,90;298,80;"Cliente nuovo; verificare fido"
+09/08/2024;Veneto;Ferrari Giulia;"Monitor 27""";14;239,90;3.358,60;Reso parziale
+09/08/2024;Veneto;Ricci Paolo;"Monitor 27""";14;239,90;3.358,60;
+11/08/2024;Sicilia;Greco Marco;"Monitor 27""";4;239,90;863,64;Consegna urgente
+14/08/2024;Lazio;Bianchi Luca;"Monitor 27""";14;239,90;3.022,74;"Cliente nuovo; verificare fido"
+15/08/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;10;34,50;327,75;"Cliente nuovo; verificare fido"
+17/08/2024;Campania;Esposito Ciro;Docking station;9;129,00;1.161,00;Consegna urgente
+18/08/2024;Lazio;Bianchi Luca;"Monitor 27""";5;239,90;1.139,52;"Cliente nuovo; verificare fido"
+19/08/2024;Campania;Esposito Ciro;Mouse ergonomico;9;24,90;224,10;"Cliente nuovo; verificare fido"
+20/08/2024;Emilia-Romagna;Bruno Elena;Docking station;15;129,00;1.935,00;
+20/08/2024;Veneto;Ferrari Giulia;Mouse ergonomico;12;24,90;298,80;
+21/08/2024;Lombardia;Rossi Mario;"Monitor 27""";20;239,90;4.798,00;
+23/08/2024;Sicilia;Greco Marco;Mouse ergonomico;20;24,90;473,10;Reso parziale
+23/08/2024;Lombardia;Colombo Anna;"Monitor 27""";2;239,90;455,81;
+24/08/2024;Lombardia;Rossi Mario;Tastiera wireless;2;34,50;69,00;
+26/08/2024;Veneto;Ricci Paolo;"Monitor 27""";20;239,90;4.558,10;
+27/08/2024;Lombardia;Colombo Anna;Stampante laser;16;189,00;3.024,00;Consegna urgente
+27/08/2024;Veneto;Ferrari Giulia;Docking station;18;129,00;2.322,00;Reso parziale
+28/08/2024;Veneto;Ricci Paolo;Mouse ergonomico;10;24,90;236,55;Consegna urgente
+28/08/2024;Campania;Esposito Ciro;Mouse ergonomico;14;24,90;348,60;
+29/08/2024;Veneto;Ricci Paolo;"Monitor 27""";1;239,90;215,91;
+01/09/2024;Lombardia;Rossi Mario;Mouse ergonomico;19;24,90;449,44;Consegna urgente
+02/09/2024;Lazio;Bianchi Luca;"Notebook 15""";18;749,00;13.482,00;Reso parziale
+05/09/2024;Lombardia;Colombo Anna;Docking station;17;129,00;2.193,00;
+07/09/2024;Campania;Esposito Ciro;Stampante laser;6;189,00;1.134,00;
+10/09/2024;Veneto;Ferrari Giulia;Tastiera wireless;5;34,50;172,50;Consegna urgente
+12/09/2024;Lombardia;Colombo Anna;"Notebook 15""";23;749,00;17.227,00;Reso parziale
+13/09/2024;Sicilia;Greco Marco;Stampante laser;7;189,00;1.190,70;
+14/09/2024;Lombardia;Colombo Anna;Stampante laser;6;189,00;1.020,60;
+14/09/2024;Lazio;Bianchi Luca;Docking station;7;129,00;903,00;"Cliente nuovo; verificare fido"
+14/09/2024;Emilia-Romagna;Bruno Elena;"Notebook 15""";13;749,00;8.763,30;"Cliente nuovo; verificare fido"
+16/09/2024;Emilia-Romagna;Bruno Elena;Tastiera wireless;19;34,50;655,50;Consegna urgente
+19/09/2024;Emilia-Romagna;Bruno Elena;Mouse ergonomico;17;24,90;380,97;

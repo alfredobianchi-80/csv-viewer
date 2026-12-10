@@ -1,0 +1,7 @@
+# Normalizza gli a capo dei file di testo (in Windows vengono estratti con CRLF)
+* text=auto
+# File di esempio: conservati esattamente come sono (servono anche ai test)
+*.csv -text
+# File binari
+*.ico binary
+*.png binary

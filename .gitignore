@@ -1,0 +1,12 @@
+# Cartelle e file generati da Visual Studio / compilazione
+.vs/
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vshost.*
+# File temporanei
+*.tmp
+~$*
