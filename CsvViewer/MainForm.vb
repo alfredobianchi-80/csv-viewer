@@ -1180,7 +1180,7 @@ Public Class MainForm
     Private ReadOnly _findCurrentHighlight As Color = Color.FromArgb(255, 150, 50)   ' arancione: cella corrente
     Private ReadOnly _findSelectedBack As Color = Color.FromArgb(204, 228, 247)      ' cella selezionata con risultato
 
-    Private Sub tstxtFind_TextChanged(sender As Object, e As EventArgs)
+    Private Sub tstxtFind_TextChanged(sender As Object, e As EventArgs) Handles tstxtFind.TextChanged
         tmrFind.Stop()
         tmrFind.Start()
     End Sub
@@ -1254,6 +1254,8 @@ Public Class MainForm
     End Function
 
     Private Sub mnuEditFind_Click(sender As Object, e As EventArgs) Handles mnuEditFind.Click
+        ' La casella Trova è nel pannello "Ricerca e filtri": se è nascosto lo si riapre.
+        If SplitContainer1.Panel1Collapsed Then SetFiltersPanelVisible(True)
         tstxtFind.Focus()
         tstxtFind.SelectAll()
     End Sub
@@ -1622,7 +1624,7 @@ Public Class MainForm
         Dim filtersActive = _filters.Count > 0 OrElse txtSearch.Text.Trim().Length > 0
         Dim rowsText = String.Format(CultureInfo.CurrentCulture, "Righe: {0:N0} di {1:N0}   Colonne: {2:N0}",
                                      _view.Count, totalRows, _table.Columns.Count)
-        If filtersActive AndAlso Not grpFilters.Visible Then rowsText &= "   (filtri attivi, pannello nascosto)"
+        If filtersActive AndAlso SplitContainer1.Panel1Collapsed Then rowsText &= "   (filtri attivi, pannello nascosto)"
         If IsEditMode Then rowsText &= "   MODIFICA ABILITATA"
         If _isDirty Then rowsText &= "   - modifiche non salvate"
         tsslRows.Text = rowsText
