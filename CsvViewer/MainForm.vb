@@ -743,7 +743,9 @@ Public Class MainForm
 
     ''' <summary>Mostra o nasconde il pannello. I filtri attivi restano applicati anche se il pannello è nascosto.</summary>
     Private Sub SetFiltersPanelVisible(visible As Boolean)
-        grpFilters.Visible = visible
+
+        Me.SplitContainer1.Panel1Collapsed = Not (visible)
+        'grpFilters.Visible = visible
         If mnuViewFilters.Checked <> visible Then mnuViewFilters.Checked = visible
         If tsbToggleFilters.Checked <> visible Then tsbToggleFilters.Checked = visible
         If visible AndAlso grpFilters.Enabled Then txtSearch.Focus()
@@ -1129,7 +1131,7 @@ Public Class MainForm
         mnuFileRecent.DropDownItems.Add(clearItem)
     End Sub
 
-    Private Sub RecentFileItem_Click(sender As Object, e As EventArgs)
+    Private Sub RecentFileItem_Click(sender As Object, e As EventArgs) ''Handles RecentFileItem.Click
         Dim filePath = TryCast(DirectCast(sender, ToolStripItem).Tag, String)
         If String.IsNullOrEmpty(filePath) Then Return
         If Not File.Exists(filePath) Then
@@ -1178,7 +1180,7 @@ Public Class MainForm
     Private ReadOnly _findCurrentHighlight As Color = Color.FromArgb(255, 150, 50)   ' arancione: cella corrente
     Private ReadOnly _findSelectedBack As Color = Color.FromArgb(204, 228, 247)      ' cella selezionata con risultato
 
-    Private Sub tstxtFind_TextChanged(sender As Object, e As EventArgs) Handles tstxtFind.TextChanged
+    Private Sub tstxtFind_TextChanged(sender As Object, e As EventArgs)
         tmrFind.Stop()
         tmrFind.Start()
     End Sub
@@ -1256,11 +1258,11 @@ Public Class MainForm
         tstxtFind.SelectAll()
     End Sub
 
-    Private Sub FindFirst_Click(sender As Object, e As EventArgs) Handles tsbFindFirst.Click, mnuEditFindFirst.Click
+    Private Sub FindFirst_Click(sender As Object, e As EventArgs) Handles mnuEditFindFirst.Click, tsbFindFirst.Click
         FindFirst()
     End Sub
 
-    Private Sub FindNext_Click(sender As Object, e As EventArgs) Handles tsbFindNext.Click, mnuEditFindNext.Click
+    Private Sub FindNext_Click(sender As Object, e As EventArgs) Handles mnuEditFindNext.Click, tsbFindNext.Click
         FindNext()
     End Sub
 
@@ -1644,6 +1646,15 @@ Public Class MainForm
             tsslFormat.Text = format
         End If
     End Sub
+
+    Private Sub mnuEsci_Click(sender As Object, e As EventArgs) Handles mnuEsci.Click
+        Call mnuFileExit_Click(Me, Nothing)
+    End Sub
+
+
+
+
+
 
 #End Region
 
